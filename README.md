@@ -1,1 +1,1 @@
-# VaultPay Infrastructure hello world.:W
+# VaultPay Infrastructure hello world.
